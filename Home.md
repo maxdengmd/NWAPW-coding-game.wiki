@@ -6,3 +6,4 @@
 ## Android Studio Tutorials ##
 <http://gamecodeschool.com/android/building-a-simple-game-engine/> - game engine
 <http://tekeye.biz/2012/android-textview-edittext-font> - changing font on textViews
+<http://gamecodeschool.com/android/coding-android-sprite-sheet-animations/> - basic animation
